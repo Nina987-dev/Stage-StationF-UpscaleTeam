@@ -1,7 +1,6 @@
 # Stage-StationF-UpscaleTeam
 
 # Automatisation de Workflows & Agents IA - Stage Station F
-**Note obtenue : 16/20**
 
 ##  Présentation
 Projet réalisé lors de mon stage chez **Upscale Team**, au sein de l'accélérateur **Station F**. Ma mission portait sur l'optimisation des processus métiers via l'intelligence artificielle et l'automatisation.
